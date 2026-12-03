@@ -101,8 +101,8 @@ A análise parte da fonte pública indicada acima e não depende de arquivos ger
 
 > **Preencher estes links antes da entrega final.**
 
-- **GitHub:** PREENCHER COM A URL DO REPOSITÓRIO
-- **Vídeo:** PREENCHER COM A URL DO VÍDEO
+- **GitHub:** https://github.com/Gabriel0Reborn/avr-nirton
+- **Vídeo:** PENDENTE — inserir a URL após publicar a apresentação.
 
 O link do GitHub deve apontar para este repositório. O link do vídeo deve estar acessível para a avaliação.
 
